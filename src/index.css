@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --transition-duration: 200ms;
+}
+html {
+  transition: background-color var(--transition-duration), color var(--transition-duration);
+}
